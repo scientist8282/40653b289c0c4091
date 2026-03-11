@@ -1,0 +1,399 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.34,0:00:02.20,Default,,0,0,0,,[CAPTIONING MADE POSSIBLE BY
+Dialogue: 0,0:00:02.30,0:00:02.84,Default,,0,0,0,,TURNER ENTERTAINMENT GROUP]
+Dialogue: 0,0:00:02.94,0:00:03.68,Default,,0,0,0,,>> ♪ I USED TO GO
+Dialogue: 0,0:00:03.77,0:00:04.51,Default,,0,0,0,,TO A HUMAN SCHOOL
+Dialogue: 0,0:00:04.60,0:00:05.72,Default,,0,0,0,,WHERE EVERYONE WAS THE SAME
+Dialogue: 0,0:00:05.82,0:00:07.10,Default,,0,0,0,,NOW I GO TO AN ANIMAL SCHOOL
+Dialogue: 0,0:00:07.19,0:00:08.72,Default,,0,0,0,,'CAUSE LYON'S MY LAST NAME
+Dialogue: 0,0:00:08.82,0:00:10.64,Default,,0,0,0,,MY GYM PARTNER'S A MONKEY ♪
+Dialogue: 0,0:00:10.74,0:00:11.44,Default,,0,0,0,,>> MONKEY, MONKEY, MONKEY!
+Dialogue: 0,0:00:11.54,0:00:13.43,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S A MONKEY ♪
+Dialogue: 0,0:00:13.52,0:00:14.10,Default,,0,0,0,,>> MONKEY, MONKEY, MONKEY!
+Dialogue: 0,0:00:14.19,0:00:14.73,Default,,0,0,0,,>> ♪ BULL SHARK, PORCUPINE
+Dialogue: 0,0:00:14.83,0:00:15.47,Default,,0,0,0,,I DON'T KNOW WHAT
+Dialogue: 0,0:00:15.57,0:00:16.24,Default,,0,0,0,,GOING TO THIS SCHOOL'S
+Dialogue: 0,0:00:16.34,0:00:17.14,Default,,0,0,0,,A PAIN IN THE-- ♪
+Dialogue: 0,0:00:17.23,0:00:17.77,Default,,0,0,0,,>> ADAM!
+Dialogue: 0,0:00:17.87,0:00:18.41,Default,,0,0,0,,>> WHAT?
+Dialogue: 0,0:00:18.51,0:00:19.09,Default,,0,0,0,,I WAS GONNA SAY "NECK."
+Dialogue: 0,0:00:19.18,0:00:19.88,Default,,0,0,0,,>> OH, THAT'S OK, THEN.
+Dialogue: 0,0:00:19.98,0:00:21.48,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S A MONKEY ♪
+Dialogue: 0,0:00:21.58,0:00:22.28,Default,,0,0,0,,>> MONKEY, MONKEY, MONKEY!
+Dialogue: 0,0:00:22.38,0:00:24.20,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S A MONKEY ♪
+Dialogue: 0,0:00:24.30,0:00:25.07,Default,,0,0,0,,>> MONKEY, MONKEY, MONKEY!
+Dialogue: 0,0:00:25.16,0:00:26.92,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S A MONKEY ♪
+Dialogue: 0,0:00:27.01,0:00:27.94,Default,,0,0,0,,>> MONKEY, MONKEY, MONKEY!
+Dialogue: 0,0:00:28.04,0:00:32.64,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S A MONKEY ♪
+Dialogue: 0,0:00:41.85,0:00:44.60,Default,,0,0,0,,[BELL RINGS]
+Dialogue: 0,0:00:44.69,0:00:45.81,Default,,0,0,0,,>> OH, MAN!
+Dialogue: 0,0:00:45.91,0:00:47.38,Default,,0,0,0,,JAKE'S GONNA GO BANAS WHEN HE
+Dialogue: 0,0:00:47.47,0:00:48.53,Default,,0,0,0,,SEES WHAT I GOT HIM.
+Dialogue: 0,0:00:48.62,0:00:50.64,Default,,0,0,0,,A LIMITED-EDITION TRUFFLES
+Dialogue: 0,0:00:50.73,0:00:53.07,Default,,0,0,0,,DUVALL POSTER SIGNED BY TRUFFLES
+Dialogue: 0,0:00:53.16,0:00:54.25,Default,,0,0,0,,HERSELF.
+Dialogue: 0,0:00:54.35,0:00:55.15,Default,,0,0,0,,HE'S GONNA THINK I'M THE BEST
+Dialogue: 0,0:00:55.24,0:00:57.61,Default,,0,0,0,,FRIEND IN THE WHOLE WORLD.
+Dialogue: 0,0:00:57.70,0:00:58.88,Default,,0,0,0,,>> WHAT'S YOUR PROBLEM, LYON?
+Dialogue: 0,0:00:58.98,0:01:00.29,Default,,0,0,0,,YOU TRYING TO START SOMETHING?
+Dialogue: 0,0:01:00.39,0:01:01.80,Default,,0,0,0,,>> NO, BULL.
+Dialogue: 0,0:01:01.89,0:01:03.33,Default,,0,0,0,,>> THAT'S IT, LYON.
+Dialogue: 0,0:01:03.42,0:01:04.51,Default,,0,0,0,,I DON'T HAVE TO TAKE THAT FROM
+Dialogue: 0,0:01:04.61,0:01:05.19,Default,,0,0,0,,YOU.
+Dialogue: 0,0:01:12.41,0:01:14.84,Default,,0,0,0,,>> ♪ IF I GIVE AWAY MY HEART
+Dialogue: 0,0:01:14.93,0:01:16.82,Default,,0,0,0,,AND START TO PLAY THE PART
+Dialogue: 0,0:01:16.92,0:01:18.71,Default,,0,0,0,,NO, I'M NOT THE TYPE
+Dialogue: 0,0:01:18.80,0:01:19.60,Default,,0,0,0,,SO DON'T BELIEVE
+Dialogue: 0,0:01:19.70,0:01:23.60,Default,,0,0,0,,THE HY-HY-HY-HY-HYPE ♪
+Dialogue: 0,0:01:23.69,0:01:24.58,Default,,0,0,0,,OH, HEY.
+Dialogue: 0,0:01:24.68,0:01:25.86,Default,,0,0,0,,DIDN'T SEE YOU THERE.
+Dialogue: 0,0:01:25.96,0:01:27.02,Default,,0,0,0,,I WAS JUST THINKING ABOUT YOU,
+Dialogue: 0,0:01:27.11,0:01:28.90,Default,,0,0,0,,AND I WAS WONDERING IF--IF YOU
+Dialogue: 0,0:01:29.00,0:01:32.31,Default,,0,0,0,,WERE THINKING ABOUT ME.
+Dialogue: 0,0:01:37.47,0:01:39.07,Default,,0,0,0,,>> HI, JAKE.
+Dialogue: 0,0:01:39.17,0:01:39.94,Default,,0,0,0,,>> OH, HEY, AD--
+Dialogue: 0,0:01:40.03,0:01:40.86,Default,,0,0,0,,[SCREAMING]
+Dialogue: 0,0:01:40.96,0:01:41.95,Default,,0,0,0,,CRIMINY!
+Dialogue: 0,0:01:42.04,0:01:43.45,Default,,0,0,0,,WHO PUMMELED YOU THIS TIME?
+Dialogue: 0,0:01:43.55,0:01:46.04,Default,,0,0,0,,>> THAT JERK BULL SHARKOWSKI.
+Dialogue: 0,0:01:46.13,0:01:46.90,Default,,0,0,0,,>> YOU HAVE REALLY GOTTA STAND
+Dialogue: 0,0:01:47.00,0:01:48.28,Default,,0,0,0,,UP FOR YOURSELF, MAN.
+Dialogue: 0,0:01:48.37,0:01:50.77,Default,,0,0,0,,YOU KNOW, SHOW SOME GRRRL POWER.
+Dialogue: 0,0:01:50.87,0:01:53.97,Default,,0,0,0,,>> ALL I DID WAS ACCIDENTALLY--
+Dialogue: 0,0:01:54.06,0:01:56.23,Default,,0,0,0,,DID YOU JUST SAY GIRL POWER?
+Dialogue: 0,0:01:56.33,0:01:59.50,Default,,0,0,0,,>> NO, NOT GIRL POWER.
+Dialogue: 0,0:01:59.59,0:02:01.96,Default,,0,0,0,,I'M TALKING ABOUT GRRRL POWER.
+Dialogue: 0,0:02:02.05,0:02:02.66,Default,,0,0,0,,SEE?
+Dialogue: 0,0:02:02.76,0:02:04.42,Default,,0,0,0,,GRRRL POWER.
+Dialogue: 0,0:02:04.52,0:02:06.73,Default,,0,0,0,,SPELLED G-R-L.
+Dialogue: 0,0:02:06.82,0:02:08.35,Default,,0,0,0,,GRRRL POWER.
+Dialogue: 0,0:02:08.45,0:02:09.44,Default,,0,0,0,,>> YOU'VE REALLY GOTTA STOP
+Dialogue: 0,0:02:09.54,0:02:12.51,Default,,0,0,0,,READING "TEEN TATLER" MAGAZINE.
+Dialogue: 0,0:02:12.60,0:02:15.60,Default,,0,0,0,,>> SO, WHAT'S NEW WITH YOU?
+Dialogue: 0,0:02:15.71,0:02:17.82,Default,,0,0,0,,>> JAKE, I GOT BEAT UP BY BULL
+Dialogue: 0,0:02:17.91,0:02:19.35,Default,,0,0,0,,SHARKOWSKI.
+Dialogue: 0,0:02:19.44,0:02:21.68,Default,,0,0,0,,>> WELL, WHAT'D YOU DO TO HIM?
+Dialogue: 0,0:02:21.78,0:02:22.74,Default,,0,0,0,,>> WHAT DID I DO TO HIM?
+Dialogue: 0,0:02:22.83,0:02:23.79,Default,,0,0,0,,NOTHING!
+Dialogue: 0,0:02:23.89,0:02:25.59,Default,,0,0,0,,ALL I DID WAS ACCIDENTALLY BUMP
+Dialogue: 0,0:02:25.68,0:02:27.63,Default,,0,0,0,,INTO HIM, AND HE TOTALLY WENT
+Dialogue: 0,0:02:27.72,0:02:29.16,Default,,0,0,0,,APE ON ME.
+Dialogue: 0,0:02:29.26,0:02:30.89,Default,,0,0,0,,>> [STAMMERING]
+Dialogue: 0,0:02:30.99,0:02:33.61,Default,,0,0,0,,WHAT DID YOU JUST SAY?
+Dialogue: 0,0:02:33.70,0:02:37.03,Default,,0,0,0,,>> I SAID BULL SHARKOWSKI WENT
+Dialogue: 0,0:02:37.12,0:02:38.56,Default,,0,0,0,,APE ON ME.
+Dialogue: 0,0:02:47.51,0:02:48.37,Default,,0,0,0,,>> THAT'S WHAT I THOUGHT YOU
+Dialogue: 0,0:02:48.47,0:02:49.11,Default,,0,0,0,,SAID.
+Dialogue: 0,0:02:49.21,0:02:49.95,Default,,0,0,0,,>> YEAH.
+Dialogue: 0,0:02:50.04,0:02:51.29,Default,,0,0,0,,THAT'S WHAT I SAID.
+Dialogue: 0,0:02:51.38,0:02:52.85,Default,,0,0,0,,WHY DO I HAVE TO KEEP REPEATING
+Dialogue: 0,0:02:52.95,0:02:53.65,Default,,0,0,0,,MYSELF.
+Dialogue: 0,0:02:53.75,0:02:55.38,Default,,0,0,0,,BULL WENT APE ON ME.
+Dialogue: 0,0:02:55.47,0:02:57.32,Default,,0,0,0,,BULL WENT APE ON ME!
+Dialogue: 0,0:02:57.42,0:03:00.43,Default,,0,0,0,,>> [SOBBING]
+Dialogue: 0,0:03:00.52,0:03:01.80,Default,,0,0,0,,>> DO YOU HEAR ME NOW?!
+Dialogue: 0,0:03:01.90,0:03:03.28,Default,,0,0,0,,>> YES, I HEARD YOU NOW!
+Dialogue: 0,0:03:03.37,0:03:06.73,Default,,0,0,0,,[SOBBING]
+Dialogue: 0,0:03:06.82,0:03:08.16,Default,,0,0,0,,>> OK.
+Dialogue: 0,0:03:08.26,0:03:09.28,Default,,0,0,0,,THAT WAS WEIRD.
+Dialogue: 0,0:03:09.38,0:03:10.76,Default,,0,0,0,,>> WHAT'S THE MATTER WITH JAKE?
+Dialogue: 0,0:03:10.85,0:03:11.39,Default,,0,0,0,,HAS HE BEEN READING
+Dialogue: 0,0:03:11.49,0:03:12.74,Default,,0,0,0,,"TEEN TATLER" AGAIN?
+Dialogue: 0,0:03:12.83,0:03:13.69,Default,,0,0,0,,>> I DON'T KNOW.
+Dialogue: 0,0:03:13.79,0:03:14.59,Default,,0,0,0,,I WAS TELLING HIM HOW BULL
+Dialogue: 0,0:03:14.69,0:03:16.29,Default,,0,0,0,,SHARKOWSKI WENT APE ON ME, AND
+Dialogue: 0,0:03:16.38,0:03:17.72,Default,,0,0,0,,THEN HE STARTED CRYING AND RAN
+Dialogue: 0,0:03:17.82,0:03:18.46,Default,,0,0,0,,OFF.
+Dialogue: 0,0:03:18.55,0:03:19.25,Default,,0,0,0,,>> AYE.
+Dialogue: 0,0:03:19.35,0:03:21.01,Default,,0,0,0,,JAKE IS MUY SENSITIVO.
+Dialogue: 0,0:03:21.11,0:03:22.93,Default,,0,0,0,,YOU HAVE TO BE SO CAREFUL WITH
+Dialogue: 0,0:03:23.03,0:03:23.67,Default,,0,0,0,,HIM.
+Dialogue: 0,0:03:23.76,0:03:25.20,Default,,0,0,0,,I MEAN, I'M JUST GLAD I'M NOT
+Dialogue: 0,0:03:25.30,0:03:26.32,Default,,0,0,0,,HIS BEST FRIEND.
+Dialogue: 0,0:03:26.42,0:03:28.56,Default,,0,0,0,,I COULDN'T DEAL WITH THE DRAMA.
+Dialogue: 0,0:03:28.65,0:03:29.84,Default,,0,0,0,,>> WELL, MAYBE JAKE--
+Dialogue: 0,0:03:29.93,0:03:31.05,Default,,0,0,0,,>> I MEAN, YOU GUYS KNOW HOW
+Dialogue: 0,0:03:31.15,0:03:32.94,Default,,0,0,0,,LOW-MAINTENANCE I AM.
+Dialogue: 0,0:03:33.03,0:03:35.08,Default,,0,0,0,,>> OF COURSE, LUPE.
+Dialogue: 0,0:03:35.18,0:03:36.78,Default,,0,0,0,,MAYBE JAKE WAS OFFENDED BY THE
+Dialogue: 0,0:03:36.87,0:03:38.76,Default,,0,0,0,,PHRASE "GOING APE."
+Dialogue: 0,0:03:38.85,0:03:39.71,Default,,0,0,0,,>> WHY WOULD HE BE OFFENDED BY
+Dialogue: 0,0:03:39.81,0:03:40.71,Default,,0,0,0,,THAT?
+Dialogue: 0,0:03:40.80,0:03:42.85,Default,,0,0,0,,>> WELL, I'M NOT SURE, BUT IT
+Dialogue: 0,0:03:42.95,0:03:44.71,Default,,0,0,0,,NEVER HURTS TO APOLOGIZE EVEN IF
+Dialogue: 0,0:03:44.80,0:03:46.27,Default,,0,0,0,,YOU DIDN'T DO ANYTHING WRONG.
+Dialogue: 0,0:03:46.37,0:03:47.20,Default,,0,0,0,,>> THAT DOESN'T MAKE ANY SENSE
+Dialogue: 0,0:03:47.29,0:03:48.70,Default,,0,0,0,,AT ALL, BUT FINE.
+Dialogue: 0,0:03:48.79,0:03:49.82,Default,,0,0,0,,I'LL GO SEE WHAT'S WRONG WITH
+Dialogue: 0,0:03:49.91,0:03:51.89,Default,,0,0,0,,THE LITTLE DRAMA QUEEN.
+Dialogue: 0,0:03:51.99,0:03:53.30,Default,,0,0,0,,>> WHY DO YOU ALWAYS GOTTA HOG
+Dialogue: 0,0:03:53.40,0:03:55.19,Default,,0,0,0,,THE CONVERSATION, INGRID?!
+Dialogue: 0,0:03:55.29,0:03:58.02,Default,,0,0,0,,>> OH, SORRY, LUPE.
+Dialogue: 0,0:04:01.36,0:04:02.58,Default,,0,0,0,,>> HEY, JAKE.
+Dialogue: 0,0:04:02.67,0:04:03.53,Default,,0,0,0,,LOOK.
+Dialogue: 0,0:04:03.63,0:04:05.64,Default,,0,0,0,,I'M SORRY I SAID THAT BACK
+Dialogue: 0,0:04:05.74,0:04:06.73,Default,,0,0,0,,THERE.
+Dialogue: 0,0:04:06.83,0:04:07.63,Default,,0,0,0,,I DIDN'T KNOW.
+Dialogue: 0,0:04:07.72,0:04:08.68,Default,,0,0,0,,>> THAT'S RIGHT!
+Dialogue: 0,0:04:08.78,0:04:10.60,Default,,0,0,0,,YOU DIDN'T KNOW.
+Dialogue: 0,0:04:10.69,0:04:13.38,Default,,0,0,0,,AND I THOUGHT YOU WERE MY BEST
+Dialogue: 0,0:04:13.47,0:04:18.04,Default,,0,0,0,,FRIEND.
+Dialogue: 0,0:04:18.14,0:04:22.52,Default,,0,0,0,,[SOBBING]
+Dialogue: 0,0:04:22.62,0:04:24.03,Default,,0,0,0,,>> JEEZ, JAKE.
+Dialogue: 0,0:04:24.12,0:04:25.30,Default,,0,0,0,,YOU'RE REALLY GETTING UPSET
+Dialogue: 0,0:04:25.40,0:04:26.42,Default,,0,0,0,,ABOUT THIS.
+Dialogue: 0,0:04:26.52,0:04:28.44,Default,,0,0,0,,>> WELL, DON'T WORRY ABOUT ME,
+Dialogue: 0,0:04:28.53,0:04:30.74,Default,,0,0,0,,'CAUSE I HAVE SOMEONE ELSE NOW.
+Dialogue: 0,0:04:30.83,0:04:33.07,Default,,0,0,0,,OLD BEST FRIEND, MEET MY NEW
+Dialogue: 0,0:04:33.17,0:04:34.87,Default,,0,0,0,,BEST FRIEND--LITTLE PEDRO
+Dialogue: 0,0:04:34.96,0:04:35.89,Default,,0,0,0,,PIGSKIN.
+Dialogue: 0,0:04:35.98,0:04:37.42,Default,,0,0,0,,HE ACTUALLY CARES ABOUT MY
+Dialogue: 0,0:04:37.52,0:04:38.86,Default,,0,0,0,,FEELINGS.
+Dialogue: 0,0:04:38.95,0:04:39.81,Default,,0,0,0,,>> YOU'RE REALLY STARTING TO
+Dialogue: 0,0:04:39.91,0:04:41.99,Default,,0,0,0,,FREAK ME OUT, JAKE.
+Dialogue: 0,0:04:42.09,0:04:43.27,Default,,0,0,0,,>> YOU SEE HOW HE TREATS ME,
+Dialogue: 0,0:04:43.37,0:04:44.17,Default,,0,0,0,,PEDRO?
+Dialogue: 0,0:04:44.26,0:04:45.16,Default,,0,0,0,,WHAT'S THAT?
+Dialogue: 0,0:04:45.25,0:04:46.43,Default,,0,0,0,,YOU WANT TO DEFEND MY HONOR
+Dialogue: 0,0:04:46.53,0:04:48.23,Default,,0,0,0,,THROUGH PHYSICAL COMBAT?
+Dialogue: 0,0:04:48.38,0:04:48.99,Default,,0,0,0,,NO, PEDRO!
+Dialogue: 0,0:04:49.09,0:04:49.86,Default,,0,0,0,,HE'S NOT WORTH IT!
+Dialogue: 0,0:04:49.95,0:04:51.87,Default,,0,0,0,,PEDRO, DON'T!
+Dialogue: 0,0:04:51.96,0:04:52.86,Default,,0,0,0,,COME ON, PEDRO.
+Dialogue: 0,0:04:52.96,0:04:54.26,Default,,0,0,0,,LET'S GO.
+Dialogue: 0,0:04:58.71,0:05:00.05,Default,,0,0,0,,>> HUH?
+Dialogue: 0,0:05:00.15,0:05:01.37,Default,,0,0,0,,WHAT THE--
+Dialogue: 0,0:05:01.46,0:05:02.80,Default,,0,0,0,,"WANT TO BE MY NEW BEST FRIEND?
+Dialogue: 0,0:05:02.90,0:05:04.24,Default,,0,0,0,,ASK ME HOW?"
+Dialogue: 0,0:05:04.34,0:05:06.07,Default,,0,0,0,,JAKE IS ADVERTISING FOR A NEW
+Dialogue: 0,0:05:06.16,0:05:08.59,Default,,0,0,0,,BEST FRIEND?
+Dialogue: 0,0:05:08.68,0:05:10.69,Default,,0,0,0,,JEEZ, HE'S REALLY SERIOUS ABOUT
+Dialogue: 0,0:05:10.79,0:05:12.33,Default,,0,0,0,,THIS.
+Dialogue: 0,0:05:12.42,0:05:13.44,Default,,0,0,0,,OOF!
+Dialogue: 0,0:05:13.54,0:05:15.04,Default,,0,0,0,,OH, SORRY, INGRID.
+Dialogue: 0,0:05:15.14,0:05:16.04,Default,,0,0,0,,>> OH, ADAM!
+Dialogue: 0,0:05:16.13,0:05:18.02,Default,,0,0,0,,UH, HI.
+Dialogue: 0,0:05:18.11,0:05:18.75,Default,,0,0,0,,>> WHAT ARE YOU GUYS WAITING IN
+Dialogue: 0,0:05:18.85,0:05:19.84,Default,,0,0,0,,LINE FOR?
+Dialogue: 0,0:05:19.94,0:05:21.25,Default,,0,0,0,,>> WE ARE AUDITIONING TO BE
+Dialogue: 0,0:05:21.34,0:05:23.83,Default,,0,0,0,,JAKE'S NEW BEST FRIEND.
+Dialogue: 0,0:05:23.93,0:05:25.02,Default,,0,0,0,,>> LUPE!
+Dialogue: 0,0:05:25.12,0:05:25.66,Default,,0,0,0,,>> WHAT?
+Dialogue: 0,0:05:25.75,0:05:26.61,Default,,0,0,0,,YOU WANT ME TO LIE?
+Dialogue: 0,0:05:26.71,0:05:29.21,Default,,0,0,0,,I'M ALL ABOUT THE TRUTH, INGRID!
+Dialogue: 0,0:05:29.30,0:05:31.12,Default,,0,0,0,,>> BUT I'M JAKE'S BEST FRIEND.
+Dialogue: 0,0:05:31.22,0:05:33.59,Default,,0,0,0,,>> YOU WERE HIS BEST FRIEND.
+Dialogue: 0,0:05:33.68,0:05:34.67,Default,,0,0,0,,>> YOU REALLY LET JAKE DOWN THIS
+Dialogue: 0,0:05:34.77,0:05:35.63,Default,,0,0,0,,TIME.
+Dialogue: 0,0:05:35.73,0:05:37.11,Default,,0,0,0,,HE THOUGHT HE COULD TRUST YOU.
+Dialogue: 0,0:05:37.20,0:05:38.54,Default,,0,0,0,,BUT ALL YOU HAD TO OFFER HIM
+Dialogue: 0,0:05:38.64,0:05:40.21,Default,,0,0,0,,WERE INSULTS AND INSINCERE
+Dialogue: 0,0:05:40.30,0:05:41.36,Default,,0,0,0,,APOLOGIES.
+Dialogue: 0,0:05:41.45,0:05:42.51,Default,,0,0,0,,I GUESS IT'S JUST NOT IN YOUR
+Dialogue: 0,0:05:42.60,0:05:43.88,Default,,0,0,0,,HUMAN NATURE TO BELIEVE THAT
+Dialogue: 0,0:05:43.98,0:05:47.24,Default,,0,0,0,,ANIMALS HAVE FEELINGS, TOO.
+Dialogue: 0,0:05:47.33,0:05:49.28,Default,,0,0,0,,>> I'M THE WORST FRIEND IN THE
+Dialogue: 0,0:05:49.38,0:05:54.02,Default,,0,0,0,,WHOLE WORLD!
+Dialogue: 0,0:05:54.11,0:05:56.48,Default,,0,0,0,,>> SO YOU CAN KICK ME AROUND OR
+Dialogue: 0,0:05:56.57,0:05:59.19,Default,,0,0,0,,THROW ME OUT WINDOWS.
+Dialogue: 0,0:05:59.29,0:06:01.66,Default,,0,0,0,,OH, AND I ALSO HAVE NO OTHER
+Dialogue: 0,0:06:01.75,0:06:04.41,Default,,0,0,0,,FRIENDS AT ALL.
+Dialogue: 0,0:06:04.50,0:06:06.42,Default,,0,0,0,,SO I CAN DEVOTE ALL MY TIME TO
+Dialogue: 0,0:06:06.51,0:06:07.41,Default,,0,0,0,,YOU.
+Dialogue: 0,0:06:07.50,0:06:09.10,Default,,0,0,0,,ALL MY TIME.
+Dialogue: 0,0:06:09.20,0:06:10.19,Default,,0,0,0,,>> I'LL PUT YOU DOWN AS A
+Dialogue: 0,0:06:10.29,0:06:11.28,Default,,0,0,0,,"MAYBE."
+Dialogue: 0,0:06:11.37,0:06:14.79,Default,,0,0,0,,>> YEAH!
+Dialogue: 0,0:06:14.89,0:06:15.75,Default,,0,0,0,,>> SHEESH.
+Dialogue: 0,0:06:15.85,0:06:17.10,Default,,0,0,0,,I THOUGHT HE'D NEVER LEAVE.
+Dialogue: 0,0:06:17.19,0:06:19.20,Default,,0,0,0,,NEXT.
+Dialogue: 0,0:06:19.30,0:06:21.22,Default,,0,0,0,,>> UH, HI, JAKE.
+Dialogue: 0,0:06:21.31,0:06:22.11,Default,,0,0,0,,HOW'S IT GOING?
+Dialogue: 0,0:06:22.21,0:06:22.75,Default,,0,0,0,,>> FINE.
+Dialogue: 0,0:06:22.85,0:06:23.84,Default,,0,0,0,,>> WHERE'S PEDRO?
+Dialogue: 0,0:06:23.94,0:06:24.64,Default,,0,0,0,,>> THINGS DIDN'T WORK OUT
+Dialogue: 0,0:06:24.74,0:06:26.18,Default,,0,0,0,,BETWEEN US, BUT THANKS FOR
+Dialogue: 0,0:06:26.27,0:06:28.38,Default,,0,0,0,,OPENING UP FRESH WOUNDS.
+Dialogue: 0,0:06:28.48,0:06:29.12,Default,,0,0,0,,HI!
+Dialogue: 0,0:06:29.21,0:06:29.91,Default,,0,0,0,,THANKS FOR APPLYING TO BE MY NEW
+Dialogue: 0,0:06:30.01,0:06:31.23,Default,,0,0,0,,BEST FRIEND!
+Dialogue: 0,0:06:31.32,0:06:32.15,Default,,0,0,0,,NOW, WHAT DO YOU HAVE TO OFFER
+Dialogue: 0,0:06:32.25,0:06:32.83,Default,,0,0,0,,ME?
+Dialogue: 0,0:06:32.92,0:06:35.00,Default,,0,0,0,,>> WELL, UH, I GOT YOU THIS
+Dialogue: 0,0:06:35.09,0:06:37.04,Default,,0,0,0,,TRUFFLES DUVALL TANK TOP.
+Dialogue: 0,0:06:37.14,0:06:39.09,Default,,0,0,0,,>> OH, MY GOSH.
+Dialogue: 0,0:06:39.19,0:06:40.15,Default,,0,0,0,,WHOA!
+Dialogue: 0,0:06:40.24,0:06:41.01,Default,,0,0,0,,THIS IS THE UPPER MIDWEST
+Dialogue: 0,0:06:41.10,0:06:42.32,Default,,0,0,0,,SPRING-BREAK TOUR TANK!
+Dialogue: 0,0:06:42.41,0:06:43.11,Default,,0,0,0,,I'VE NEVER SEEN ONE IN THIS
+Dialogue: 0,0:06:43.21,0:06:44.87,Default,,0,0,0,,CONDITION BEFORE.
+Dialogue: 0,0:06:44.97,0:06:45.83,Default,,0,0,0,,>> OH, YEAH.
+Dialogue: 0,0:06:45.93,0:06:46.95,Default,,0,0,0,,I KNOW HOW TO GET JAKE TO
+Dialogue: 0,0:06:47.05,0:06:47.95,Default,,0,0,0,,FORGIVE ME.
+Dialogue: 0,0:06:48.04,0:06:49.70,Default,,0,0,0,,A LIMITED-EDITION, SIGNED POSTER
+Dialogue: 0,0:06:49.80,0:06:51.24,Default,,0,0,0,,OF TRUFFLES DUVALL.
+Dialogue: 0,0:06:51.33,0:06:52.48,Default,,0,0,0,,I BET BULL TOOK IT WHILE I WAS
+Dialogue: 0,0:06:52.58,0:06:55.78,Default,,0,0,0,,UNCONSCIOUS.
+Dialogue: 0,0:06:55.87,0:06:56.54,Default,,0,0,0,,>> LOOK.
+Dialogue: 0,0:06:56.64,0:06:58.27,Default,,0,0,0,,THIS WAS ALL HIS IDEA.
+Dialogue: 0,0:06:58.37,0:06:59.71,Default,,0,0,0,,I MEAN, I THINK I'VE GOT PLENTY
+Dialogue: 0,0:06:59.80,0:07:02.84,Default,,0,0,0,,OF FRIENDS.
+Dialogue: 0,0:07:02.94,0:07:03.90,Default,,0,0,0,,>> YEAH.
+Dialogue: 0,0:07:03.99,0:07:05.56,Default,,0,0,0,,WELL, TO TELL YOU THE TRUTH, I'M
+Dialogue: 0,0:07:05.65,0:07:06.80,Default,,0,0,0,,NOT SURE HOW MUCH WE HAVE IN
+Dialogue: 0,0:07:06.90,0:07:07.70,Default,,0,0,0,,COMMON, COACH.
+Dialogue: 0,0:07:07.80,0:07:09.27,Default,,0,0,0,,I'M NOT TOO INTO SPORTS, AND I'M
+Dialogue: 0,0:07:09.36,0:07:10.70,Default,,0,0,0,,MUCH, MUCH YOUNGER THAN YOU.
+Dialogue: 0,0:07:10.80,0:07:12.37,Default,,0,0,0,,BUT, HEY, THANKS FOR APPLYING.
+Dialogue: 0,0:07:12.46,0:07:14.73,Default,,0,0,0,,>> UH, WELL, OK.
+Dialogue: 0,0:07:14.83,0:07:16.94,Default,,0,0,0,,IF YOU CHANGE YOUR MIND, I GUESS
+Dialogue: 0,0:07:17.04,0:07:20.24,Default,,0,0,0,,YOU KNOW WHERE TO FIND ME.
+Dialogue: 0,0:07:20.33,0:07:21.55,Default,,0,0,0,,WHEEL ME BACK TO THE GYM,
+Dialogue: 0,0:07:21.64,0:07:24.10,Default,,0,0,0,,HORACE.
+Dialogue: 0,0:07:24.20,0:07:26.02,Default,,0,0,0,,>> OH, THAT WAS A TOUGH ONE.
+Dialogue: 0,0:07:26.11,0:07:27.74,Default,,0,0,0,,I FEEL FOR THE OLD GAL.
+Dialogue: 0,0:07:27.84,0:07:28.42,Default,,0,0,0,,OK.
+Dialogue: 0,0:07:28.51,0:07:31.39,Default,,0,0,0,,WHO'S NEXT?
+Dialogue: 0,0:07:31.48,0:07:34.07,Default,,0,0,0,,OH, IT'S YOU AGAIN.
+Dialogue: 0,0:07:34.17,0:07:34.75,Default,,0,0,0,,>> YEAH, JAKE.
+Dialogue: 0,0:07:34.84,0:07:35.58,Default,,0,0,0,,I GOT SOMETHING FOR YOU, OLD
+Dialogue: 0,0:07:35.67,0:07:36.60,Default,,0,0,0,,BUDDY.
+Dialogue: 0,0:07:36.70,0:07:37.50,Default,,0,0,0,,I HAD TO WRESTLE IT BACK FROM
+Dialogue: 0,0:07:37.59,0:07:39.16,Default,,0,0,0,,BULL SHARKOWSKI, SO IT GOT A
+Dialogue: 0,0:07:39.25,0:07:40.37,Default,,0,0,0,,LITTLE RUFFLED IN THE FIGHT.
+Dialogue: 0,0:07:40.47,0:07:41.18,Default,,0,0,0,,BUT YOU CAN KIND OF PIECE
+Dialogue: 0,0:07:41.33,0:07:42.64,Default,,0,0,0,,TOGETHER THE SIGNATURE.
+Dialogue: 0,0:07:42.74,0:07:46.00,Default,,0,0,0,,>> YOU HATE TRUFFLES DUVALL?
+Dialogue: 0,0:07:46.09,0:07:48.71,Default,,0,0,0,,AND GRRRL POWER STINKS?
+Dialogue: 0,0:07:48.81,0:07:49.83,Default,,0,0,0,,>> WHAT?
+Dialogue: 0,0:07:49.93,0:07:50.79,Default,,0,0,0,,NO!
+Dialogue: 0,0:07:50.89,0:07:51.72,Default,,0,0,0,,>> THAT'S WHAT YOU WROTE ON THE
+Dialogue: 0,0:07:51.82,0:07:53.13,Default,,0,0,0,,POSTER, ADAM.
+Dialogue: 0,0:07:53.22,0:07:54.18,Default,,0,0,0,,>> I DIDN'T WRITE THAT.
+Dialogue: 0,0:07:54.28,0:07:55.69,Default,,0,0,0,,IT WAS BULL!
+Dialogue: 0,0:07:55.78,0:07:57.70,Default,,0,0,0,,>> THIS IS THE LAST STRAW, LYON!
+Dialogue: 0,0:07:57.79,0:07:59.10,Default,,0,0,0,,I NEVER WANT TO SEE YOU AGAIN
+Dialogue: 0,0:07:59.20,0:08:01.44,Default,,0,0,0,,FOR AS LONG AS I LIVE!
+Dialogue: 0,0:08:01.53,0:08:03.23,Default,,0,0,0,,>> BUT, JAKE, IT'S NOT MY FAULT.
+Dialogue: 0,0:08:03.33,0:08:07.36,Default,,0,0,0,,>> QUIT HOLDING UP THE LINE.
+Dialogue: 0,0:08:07.45,0:08:08.92,Default,,0,0,0,,>> ADAM, YOU NEED TO LEARN WHEN
+Dialogue: 0,0:08:09.01,0:08:10.93,Default,,0,0,0,,TO TAKE "NO" FOR AN ANSWER.
+Dialogue: 0,0:08:11.03,0:08:11.70,Default,,0,0,0,,>> YEAH.
+Dialogue: 0,0:08:11.80,0:08:12.89,Default,,0,0,0,,I CAN'T THINK OF ANYTHING SHORT
+Dialogue: 0,0:08:12.98,0:08:14.55,Default,,0,0,0,,OF INTRODUCING JAKE TO TRUFFLES
+Dialogue: 0,0:08:14.64,0:08:16.05,Default,,0,0,0,,DUVALL HERSELF THAT WOULD GET
+Dialogue: 0,0:08:16.14,0:08:18.95,Default,,0,0,0,,YOU BACK IN HIS GOOD GRACES.
+Dialogue: 0,0:08:19.05,0:08:19.85,Default,,0,0,0,,>> I'M SORRY, BUT THANKS FOR
+Dialogue: 0,0:08:19.95,0:08:21.10,Default,,0,0,0,,APPLYING.
+Dialogue: 0,0:08:21.19,0:08:22.37,Default,,0,0,0,,I'M NEVER GONNA FIND THAT
+Dialogue: 0,0:08:22.47,0:08:25.06,Default,,0,0,0,,SPECIAL SOMEONE AT THIS RATE.
+Dialogue: 0,0:08:25.16,0:08:26.63,Default,,0,0,0,,NEXT!
+Dialogue: 0,0:08:26.73,0:08:28.17,Default,,0,0,0,,OH!
+Dialogue: 0,0:08:28.26,0:08:29.41,Default,,0,0,0,,IT'S--IT'S--
+Dialogue: 0,0:08:29.51,0:08:30.63,Default,,0,0,0,,[STAMMERING]
+Dialogue: 0,0:08:30.72,0:08:35.00,Default,,0,0,0,,IT'S YOU!
+Dialogue: 0,0:08:35.10,0:08:36.09,Default,,0,0,0,,>> UH.
+Dialogue: 0,0:08:36.19,0:08:37.44,Default,,0,0,0,,OH, HEY, JAKE!
+Dialogue: 0,0:08:37.53,0:08:38.36,Default,,0,0,0,,THAT'S RIGHT.
+Dialogue: 0,0:08:38.52,0:08:41.18,Default,,0,0,0,,IT'S ME--TRUFFLES DUVALL, THE
+Dialogue: 0,0:08:41.27,0:08:43.60,Default,,0,0,0,,STAR OF MY VERY OWN TEENY POP
+Dialogue: 0,0:08:43.70,0:08:44.82,Default,,0,0,0,,POP BAND...
+Dialogue: 0,0:08:44.92,0:08:45.94,Default,,0,0,0,,AND YOUR ALL-TIME FAVORITE
+Dialogue: 0,0:08:46.03,0:08:46.86,Default,,0,0,0,,CELEBRITY.
+Dialogue: 0,0:08:46.96,0:08:48.62,Default,,0,0,0,,[GIGGLING]
+Dialogue: 0,0:08:48.72,0:08:49.30,Default,,0,0,0,,>> WOW!
+Dialogue: 0,0:08:49.39,0:08:50.38,Default,,0,0,0,,WHY ARE YOU HERE, TRUFFLES?
+Dialogue: 0,0:08:50.48,0:08:52.72,Default,,0,0,0,,>> WELL, YOUR GOOD--I MEAN
+Dialogue: 0,0:08:52.81,0:08:56.04,Default,,0,0,0,,BEST FRIEND ADAM LYON CALLED ME.
+Dialogue: 0,0:08:56.14,0:08:57.84,Default,,0,0,0,,HE KNOWS MY PRIVATE NUMBER
+Dialogue: 0,0:08:57.93,0:08:59.56,Default,,0,0,0,,'CAUSE HE'S COOL AND STUFF.
+Dialogue: 0,0:08:59.65,0:09:01.54,Default,,0,0,0,,ANYWAY, HE TOLD ME THAT YOU TWO
+Dialogue: 0,0:09:01.63,0:09:03.04,Default,,0,0,0,,HAD A LITTLE FALLING OUT, AND HE
+Dialogue: 0,0:09:03.14,0:09:04.26,Default,,0,0,0,,ASKED ME IF I COULD COME HERE TO
+Dialogue: 0,0:09:04.35,0:09:05.69,Default,,0,0,0,,TELL YOU HOW MUCH ADAM LIKES
+Dialogue: 0,0:09:05.79,0:09:06.97,Default,,0,0,0,,YOU AND THINKS YOU'RE THE BEST
+Dialogue: 0,0:09:07.07,0:09:08.45,Default,,0,0,0,,FRIEND HE'S EVER HAD.
+Dialogue: 0,0:09:08.54,0:09:09.85,Default,,0,0,0,,AND IF THERE'S SOME WAY THAT HE
+Dialogue: 0,0:09:09.95,0:09:11.87,Default,,0,0,0,,INSULTED YOU, HE'S VERY, VERY,
+Dialogue: 0,0:09:11.96,0:09:14.87,Default,,0,0,0,,VERY, VERY SORRY.
+Dialogue: 0,0:09:14.96,0:09:18.00,Default,,0,0,0,,>> OH, ADAM CALLED YOU, DID HE?
+Dialogue: 0,0:09:18.10,0:09:20.79,Default,,0,0,0,,THAT'S VERY, UH, INTERESTING.
+Dialogue: 0,0:09:20.88,0:09:21.81,Default,,0,0,0,,>> WELL, HE JUST WANTED TO
+Dialogue: 0,0:09:21.90,0:09:23.91,Default,,0,0,0,,MAKE SURE THAT YOU KNEW HOW
+Dialogue: 0,0:09:24.01,0:09:26.70,Default,,0,0,0,,SORRY ADAM WAS.
+Dialogue: 0,0:09:26.79,0:09:27.78,Default,,0,0,0,,SO YOU SHOULD FORGIVE HIM.
+Dialogue: 0,0:09:27.88,0:09:28.43,Default,,0,0,0,,BYE.
+Dialogue: 0,0:09:28.52,0:09:29.16,Default,,0,0,0,,>> WAIT A MINUTE!
+Dialogue: 0,0:09:29.25,0:09:30.91,Default,,0,0,0,,[SNIFFING]
+Dialogue: 0,0:09:31.01,0:09:31.91,Default,,0,0,0,,THAT'S IT.
+Dialogue: 0,0:09:32.00,0:09:34.01,Default,,0,0,0,,[SCREAMING]
+Dialogue: 0,0:09:34.11,0:09:36.25,Default,,0,0,0,,NICE TRY, WHOEVER YOU ARE.
+Dialogue: 0,0:09:36.35,0:09:38.24,Default,,0,0,0,,BUT THE REAL TRUFFLES DUVALL HAS
+Dialogue: 0,0:09:38.33,0:09:40.09,Default,,0,0,0,,HER OWN BRAND OF SICKLY SWEET
+Dialogue: 0,0:09:40.19,0:09:42.01,Default,,0,0,0,,DESIGNER PERFUME...
+Dialogue: 0,0:09:42.11,0:09:46.57,Default,,0,0,0,,WHILE YOU SMELL JUST LIKE ADAM!
+Dialogue: 0,0:09:47.28,0:09:48.11,Default,,0,0,0,,>> THAT'S RIGHT.
+Dialogue: 0,0:09:48.21,0:09:48.79,Default,,0,0,0,,IT'S ME.
+Dialogue: 0,0:09:48.88,0:09:49.74,Default,,0,0,0,,WHY DON'T YOU JUST ACCEPT MY
+Dialogue: 0,0:09:49.84,0:09:51.76,Default,,0,0,0,,APOLOGY, JAKE, ESPECIALLY AFTER
+Dialogue: 0,0:09:51.86,0:09:52.79,Default,,0,0,0,,EVERYTHING THAT I WENT THROUGH
+Dialogue: 0,0:09:52.88,0:09:54.29,Default,,0,0,0,,TO PROVE THAT I WAS SORRY?
+Dialogue: 0,0:09:54.38,0:09:56.30,Default,,0,0,0,,GETTING BEAT UP BY BULL AGAIN,
+Dialogue: 0,0:09:56.40,0:09:57.68,Default,,0,0,0,,HIT IN THE FACE BY PEDRO,
+Dialogue: 0,0:09:57.77,0:09:59.62,Default,,0,0,0,,DRESSING UP LIKE A GIRL.
+Dialogue: 0,0:09:59.72,0:10:01.03,Default,,0,0,0,,HONESTLY, I DIDN'T KNOW THAT
+Dialogue: 0,0:10:01.13,0:10:03.62,Default,,0,0,0,,"GOING APE" WAS AN INSULT.
+Dialogue: 0,0:10:03.72,0:10:04.81,Default,,0,0,0,,>> INSULT?
+Dialogue: 0,0:10:04.90,0:10:06.12,Default,,0,0,0,,THAT'S NOT AN INSULT, ADAM.
+Dialogue: 0,0:10:06.21,0:10:07.36,Default,,0,0,0,,IT'S THE ULTIMATE MONKEY
+Dialogue: 0,0:10:07.46,0:10:08.36,Default,,0,0,0,,COMPLIMENT.
+Dialogue: 0,0:10:08.45,0:10:09.60,Default,,0,0,0,,IF SOMEONE SAYS THAT YOU'VE GONE
+Dialogue: 0,0:10:09.69,0:10:10.94,Default,,0,0,0,,APE, IT MEANS YOU'VE GOTTEN
+Dialogue: 0,0:10:11.04,0:10:13.44,Default,,0,0,0,,ABOUT AS MONKEY AS YOU CAN GET.
+Dialogue: 0,0:10:13.53,0:10:14.78,Default,,0,0,0,,>> THEN WHY WERE YOU SO MAD AT
+Dialogue: 0,0:10:14.87,0:10:15.67,Default,,0,0,0,,ME?
+Dialogue: 0,0:10:15.77,0:10:17.02,Default,,0,0,0,,>> WELL, I WAS JUST JEALOUS THAT
+Dialogue: 0,0:10:17.11,0:10:18.49,Default,,0,0,0,,YOU DIDN'T SAY IT TO ME.
+Dialogue: 0,0:10:18.58,0:10:20.02,Default,,0,0,0,,I MEAN, HERE I AM, YOUR BEST
+Dialogue: 0,0:10:20.12,0:10:21.98,Default,,0,0,0,,FRIEND, AND YOU LAY THAT KIND OF
+Dialogue: 0,0:10:22.07,0:10:23.61,Default,,0,0,0,,SUGAR ON A MEAN OLD BULL SHARK
+Dialogue: 0,0:10:23.70,0:10:24.37,Default,,0,0,0,,INSTEAD?
+Dialogue: 0,0:10:24.46,0:10:25.58,Default,,0,0,0,,WHAT'S WRONG WITH THAT PICTURE,
+Dialogue: 0,0:10:25.68,0:10:27.41,Default,,0,0,0,,ADAM?
+Dialogue: 0,0:10:27.50,0:10:28.49,Default,,0,0,0,,>> [SCREAMS]
+Dialogue: 0,0:10:28.59,0:10:29.71,Default,,0,0,0,,I CAN'T BELIEVE YOU MADE ME
+Dialogue: 0,0:10:29.80,0:10:30.82,Default,,0,0,0,,SQUIRM LIKE THAT JUST 'CAUSE I
+Dialogue: 0,0:10:30.92,0:10:33.22,Default,,0,0,0,,DIDN'T GIVE YOU A COMPLIMENT.
+Dialogue: 0,0:10:33.32,0:10:35.85,Default,,0,0,0,,JAKE SPIDERMONKEY, YOU ARE NOW
+Dialogue: 0,0:10:35.94,0:10:37.64,Default,,0,0,0,,OFFICIALLY ON MY FORMER
+Dialogue: 0,0:10:37.73,0:10:39.33,Default,,0,0,0,,BEST-FRIEND LIST.
+Dialogue: 0,0:10:39.42,0:10:40.64,Default,,0,0,0,,>> COME ON, ADAM.
+Dialogue: 0,0:10:40.74,0:10:43.04,Default,,0,0,0,,I'M SORRY!
+Dialogue: 0,0:10:43.13,0:10:45.05,Default,,0,0,0,,>> I DON'T CARE!
+Dialogue: 0,0:10:45.15,0:10:47.64,Default,,0,0,0,,>> BUT I'M REALLY, REALLY SORRY.
+Dialogue: 0,0:10:47.74,0:10:49.37,Default,,0,0,0,,>> BUT I REALLY, REALLY DON'T
+Dialogue: 0,0:10:49.46,0:10:50.13,Default,,0,0,0,,CARE.
+Dialogue: 0,0:10:50.23,0:10:51.16,Default,,0,0,0,,>> LOOKS LIKE LYON NEEDS A NEW
+Dialogue: 0,0:10:51.25,0:10:52.15,Default,,0,0,0,,BEST FRIEND.
+Dialogue: 0,0:10:52.24,0:10:52.85,Default,,0,0,0,,COME ON, HORACE.
+Dialogue: 0,0:10:52.95,0:10:54.42,Default,,0,0,0,,IT'S GO TIME.
+Dialogue: 0,0:10:54.51,0:10:56.05,Default,,0,0,0,,HEY, LYON, WAIT UP.
+Dialogue: 0,0:10:56.14,0:10:56.84,Default,,0,0,0,,WANT TO GO TO THE MALT SHOP AND
+Dialogue: 0,0:10:56.94,0:11:00.68,Default,,0,0,0,,SPLIT A SUNDAE?
+Dialogue: 0,0:11:00.78,0:11:02.44,Default,,0,0,0,,[CAPTIONING MADE POSSIBLE BY
+Dialogue: 0,0:11:02.54,0:11:03.95,Default,,0,0,0,,TURNER ENTERTAINMENT GROUP]
+Dialogue: 0,0:11:04.04,0:11:05.51,Default,,0,0,0,,[CAPTIONED BY THE NATIONAL
+Dialogue: 0,0:11:05.61,0:11:07.37,Default,,0,0,0,,CAPTIONING INSTITUTE
+Dialogue: 0,0:11:07.46,0:11:08.42,Default,,0,0,0,,--www.ncicap.org--]
